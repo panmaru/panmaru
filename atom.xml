@@ -6,7 +6,7 @@
   <link href="https://panmaru.github.io/atom.xml" rel="self"/>
   
   <link href="https://panmaru.github.io/"/>
-  <updated>2026-12-13T13:10:41.834Z</updated>
+  <updated>2026-12-13T13:37:52.354Z</updated>
   <id>https://panmaru.github.io/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>一年之后</title>
+    <link href="https://panmaru.github.io/2026/12/13/one-year-later/"/>
+    <id>https://panmaru.github.io/2026/12/13/one-year-later/</id>
+    <published>2026-12-13T13:25:05.000Z</published>
+    <updated>2026-12-13T13:37:52.354Z</updated>
+    
+    <content type="html"><![CDATA[<p>上次写博客还是2025年11月25日，距离现在已经一年了。</p><p>上班半年，体会到AI对就业的冲击之大，不知道未来该怎么办。</p>]]></content>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;上次写博客还是2025年11月25日，距离现在已经一年了。&lt;/p&gt;
+&lt;p&gt;上班半年，体会到AI对就业的冲击之大，不知道未来该怎么办。&lt;/p&gt;
+</summary>
+        
+      
+    
+    
+    
+    
+  </entry>
   
   <entry>
     <title>使用GDB调试多进程C程序</title>
